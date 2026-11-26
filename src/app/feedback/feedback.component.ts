@@ -1,7 +1,7 @@
 import type { OnInit } from '@angular/core'
 import { Component } from '@angular/core'
 import { FormControl, FormGroup, Validators } from '@angular/forms'
-import type { Router } from '@angular/router'
+import { Router } from '@angular/router'
 import { CommonModule } from '@angular/common'
 import { FormsModule } from '@angular/forms'
 import { MatButtonModule } from '@angular/material/button'
